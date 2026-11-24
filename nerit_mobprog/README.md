@@ -31,3 +31,11 @@ Reflection:
 Setting up Flutter turned out to be the hardest part of the whole process—even tougher than writing the actual UI code. Reinstalling the SDK and moving it from my C: drive to D: caused a chain reaction of configuration issues, mostly because of version differences between the newly installed Flutter SDK, Gradle, and Kotlin. Even small mismatches in settings.gradle.kts or leftover cached paths from the old installation were enough to break the build before the app could even launch.
 
 On top of the version headaches, running a virtual Android emulator put too much strain on my system and slowed everything down while compiling. Switching to an external physical Android phone made a huge difference—it lessened the load on my machine, sped up build and testing times, and let me focus on actually fixing code bugs instead of waiting on a heavy emulator to respond. Overall, troubleshooting all these setup errors taught me how important it is to keep SDK paths, Gradle dependencies, and pubspec.yaml configurations aligned before diving into development.
+
+### Laboratory 2: 
+
+Some of the errors I encountered and resolved:
+- When I made new posts, it has a default image of which I set as and became the default photo of a post. But since I want to have different pictures every post of every user, I changed the postImage from Boolean to String so that I could set different value than just relying on its boolean state where if it's true, it will display the default photo. And by that, if I want to add a different photo every post, I will just change the postImage directory in the newsfeed_screen where the photo will be its own.
+
+
+Reflection:

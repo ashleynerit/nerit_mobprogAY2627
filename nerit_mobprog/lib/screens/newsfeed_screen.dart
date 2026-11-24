@@ -40,6 +40,38 @@ class NewsFeedScreen extends StatelessWidget {
           postImage: 'assets/images/paige.jpg',
           date: 'May 19',
         ),
+        NewsFeedCard(
+          userName: 'Crane Ethan Alfanta',
+          profileImage: 'assets/images/crane.jpg',
+          postContent: 'baby',
+          numOfLikes: 720,
+          postImage: 'assets/images/euna.jpg',
+          date: 'July 28',
+        ),
+        NewsFeedCard(
+          userName: 'Prince Larry Alfanta',
+          profileImage: 'assets/images/larry.jpg',
+          postContent: 'mi amore',
+          numOfLikes: 720,
+          postImage: 'assets/images/adi.jpg',
+          date: 'March 13',
+        ),
+        NewsFeedCard(
+          userName: 'Randell Shan Alfanta',
+          profileImage: 'assets/images/randell.jpg',
+          postContent: '6th',
+          numOfLikes: 720,
+          postImage: 'assets/images/maye.jpg',
+          date: 'June 4',
+        ),
+        NewsFeedCard(
+          userName: 'Hans Gabriel Alfanta',
+          profileImage: 'assets/images/gab.jpg',
+          postContent: 'tulog na',
+          numOfLikes: 720,
+          postImage: 'assets/images/hya.jpg',
+          date: 'December 31',
+        ),
       ],
     );
   }
