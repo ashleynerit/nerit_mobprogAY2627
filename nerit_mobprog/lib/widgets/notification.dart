@@ -1,4 +1,4 @@
-import 'package:roxas_mobprog/widgets/custom_text.dart';
+import 'package:nerit_mobprog/widgets/custom_text.dart';
 
 import '../widgets/custom_text.dart';
 
