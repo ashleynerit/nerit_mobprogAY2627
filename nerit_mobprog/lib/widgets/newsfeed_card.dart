@@ -9,19 +9,17 @@ class NewsFeedCard extends StatelessWidget {
   final String postContent;
   final String date;
   final int numOfLikes;
-  final bool hasImage;
+  final String? postImage;
   final String profileImage;
-  final String commentProfileImage;
 
   const NewsFeedCard({
     super.key,
     required this.userName,
     required this.postContent,
     this.numOfLikes = 0,
-    this.hasImage = false,
+    this.postImage,
     required this.date,
     required this.profileImage,
-    required this.commentProfileImage,
   });
 
   @override
@@ -80,9 +78,9 @@ class NewsFeedCard extends StatelessWidget {
               color: Colors.black,
             ),
             SizedBox(height: ScreenUtil().setHeight(5)),
-            if (hasImage)
+            if (postImage != null)
               Image.asset(
-                'assets/images/leticia.jpg',
+                postImage!,
                 width: double.infinity,
                 height: ScreenUtil().setHeight(300),
                 fit: BoxFit.cover,
