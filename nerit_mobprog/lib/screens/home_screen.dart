@@ -18,15 +18,17 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final isNotificationScreen = _selectedIndex == 1;
+
     return Scaffold(
       appBar: AppBar(
         shadowColor: WD_TEXT_COLOR_WHITE,
         elevation: 2,
         title: CustomText(
-          text: _selectedIndex == 1 ? 'Notifications' : 'Wanderdust',
+          text: isNotificationScreen ? 'Notifications' : 'Wanderdust',
           fontSize: ScreenUtil().setSp(25),
-          color: WD_PRIMARY,
-          fontFamily: 'Klavika',
+          color: isNotificationScreen ? Colors.black : WD_PRIMARY,
+          fontFamily: isNotificationScreen ? 'Frutiger' : 'Klavika',
         ),
       ),
       body: IndexedStack(

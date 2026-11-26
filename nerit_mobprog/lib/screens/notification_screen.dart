@@ -1,5 +1,4 @@
 import '../widgets/notification.dart' as notif;
-import '../constants.dart';
 
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
@@ -17,22 +16,73 @@ class _NotificationScreenState extends State<NotificationScreen> {
     return Container(
       color: Colors.white,
       width: ScreenUtil().screenWidth,
-      child: const Column(
-        children: [
+      child: ListView(
+        children: const [
           notif.Notification(
             name: 'Prince Lomeo Alfanta and 7 others',
-            post: 'Post',
+            profileImage: 'assets/images/lomeo.jpg',
+            post: 'Hi, guys like4like mga ropa ko jan',
             description: 'Liked your post.',
+          ),
+          notif.Notification(
+            name: 'Prince Lomeo Alfanta',
+            profileImage: 'assets/images/lomeo.jpg',
+            post: 'misyu bbqng maarte',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Art Vincent Alfanta',
+            profileImage: 'assets/images/art.jpg',
+            post: 'my pretty mowmy',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Clane Nathan Alfanta',
+            profileImage: 'assets/images/clane.jpg',
+            post: 'vivian',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Crane Ethan Alfanta',
+            profileImage: 'assets/images/crane.jpg',
+            post: 'baby',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Prince Larry Alfanta',
+            profileImage: 'assets/images/larry.jpg',
+            post: 'mi amore',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Randell Shan Alfanta',
+            profileImage: 'assets/images/randell.jpg',
+            post: 'misyu bbqng maarte',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Hans Gabriel Alfanta',
+            profileImage: 'assets/images/gab.jpg',
+            post: 'tulog na',
+            description: 'Posted a photo.',
           ),
           notif.Notification(
             name: 'Winter Aconite Alfanta',
-            post: 'Post',
-            description: 'Commented on your post.',
+            profileImage: 'assets/images/aconite.jpg',
+            post: 'So pretty, Ashy!!',
+            description: 'Posted a photo.',
           ),
           notif.Notification(
             name: 'Ashery Nicole Eleazar',
-            post: 'Post',
-            description: 'Liked your post.',
+            profileImage: 'assets/images/ashy.jpg',
+            post: 'Parang mabait lang, @Winter Aconite Alfanta',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Winter Aconite Alfanta',
+            profileImage: 'assets/images/aconite.jpg',
+            post: 'Friend',
+            description: 'Accepted your friend request.',
           ),
           Divider(),
         ],

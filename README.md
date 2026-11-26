@@ -36,6 +36,6 @@ On top of the version headaches, running a virtual Android emulator put too much
 
 Some of the errors I encountered and resolved:
 - When I made new posts, it has a default image of which I set as and became the default photo of a post. But since I want to have different pictures every post of every user, I changed the postImage from Boolean to String so that I could set different value than just relying on its boolean state where if it's true, it will display the default photo. And by that, if I want to add a different photo every post, I will just change the postImage directory in the newsfeed_screen where the photo will be its own.
-
+- In the notification screen, I was able to change AppBar from Wanderdust to Notifications but setting a logic in which it reads if the notificationScreen is being shown, the name changes to Notifications and the color became black and the font became Frutiger. I also added a photo to each notification of who the user is and made it a ListView is it could be scrollable.
 
 Reflection:
