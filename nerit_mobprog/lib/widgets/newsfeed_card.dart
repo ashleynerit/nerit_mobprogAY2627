@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../constants.dart';
@@ -92,7 +92,7 @@ class NewsFeedCard extends StatelessWidget {
                   onPressed: () {},
                   icon: Icon(
                     Icons.favorite_border,
-                    color: Colors.redAccent,
+                    color: const Color.fromARGB(255, 63, 0, 94),
                     size: ScreenUtil().setSp(18),
                   ),
                   label: CustomText(

@@ -1,7 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../constants.dart';
 import '../screens/newsfeed_screen.dart';
+import '../screens/notification_screen.dart';
 import '../widgets/custom_text.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -13,29 +15,23 @@ class HomeScreen extends StatefulWidget {
 
 class _HomeScreenState extends State<HomeScreen> {
   int _selectedIndex = 0;
-  final PageController _pageController = PageController();
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        shadowColor: FB_TEXT_COLOR_WHITE,
+        shadowColor: WD_TEXT_COLOR_WHITE,
         elevation: 2,
         title: CustomText(
-          text: 'facebook',
+          text: _selectedIndex == 1 ? 'Notifications' : 'Wanderdust',
           fontSize: ScreenUtil().setSp(25),
-          color: FB_PRIMARY,
+          color: WD_PRIMARY,
           fontFamily: 'Klavika',
         ),
       ),
-      body: PageView(
-        controller: _pageController,
-        children: const <Widget>[NewsFeedScreen()],
-        onPageChanged: (page) {
-          setState(() {
-            _selectedIndex = page;
-          });
-        },
+      body: IndexedStack(
+        index: _selectedIndex,
+        children: const <Widget>[NewsFeedScreen(), NotificationScreen()],
       ),
       bottomNavigationBar: BottomNavigationBar(
         showSelectedLabels: false,
@@ -48,7 +44,7 @@ class _HomeScreenState extends State<HomeScreen> {
             label: 'Notifications',
           ),
         ],
-        selectedItemColor: FB_PRIMARY,
+        selectedItemColor: WD_PRIMARY,
         currentIndex: _selectedIndex,
       ),
     );
@@ -58,6 +54,5 @@ class _HomeScreenState extends State<HomeScreen> {
     setState(() {
       _selectedIndex = value;
     });
-    _pageController.jumpToPage(value);
   }
 }

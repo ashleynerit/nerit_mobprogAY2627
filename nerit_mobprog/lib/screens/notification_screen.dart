@@ -1,6 +1,7 @@
 import '../widgets/notification.dart' as notif;
+import '../constants.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 class NotificationScreen extends StatefulWidget {
@@ -19,9 +20,19 @@ class _NotificationScreenState extends State<NotificationScreen> {
       child: const Column(
         children: [
           notif.Notification(
-            name: 'Test',
+            name: 'Prince Lomeo Alfanta and 7 others',
             post: 'Post',
-            description: 'Description',
+            description: 'Liked your post.',
+          ),
+          notif.Notification(
+            name: 'Winter Aconite Alfanta',
+            post: 'Post',
+            description: 'Commented on your post.',
+          ),
+          notif.Notification(
+            name: 'Ashery Nicole Eleazar',
+            post: 'Post',
+            description: 'Liked your post.',
           ),
           Divider(),
         ],
