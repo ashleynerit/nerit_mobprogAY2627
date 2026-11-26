@@ -19,7 +19,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
       child: ListView(
         children: const [
           notif.Notification(
-            name: 'Prince Lomeo Alfanta and 7 others',
+            name: 'Prince Lomeo Alfanta and 9 others',
             profileImage: 'assets/images/lomeo.jpg',
             post: 'Hi, guys like4like mga ropa ko jan',
             description: 'Liked your post.',
@@ -79,11 +79,60 @@ class _NotificationScreenState extends State<NotificationScreen> {
             description: 'Posted a photo.',
           ),
           notif.Notification(
+            name: 'Prince Lomeo Alfanta',
+            profileImage: 'assets/images/lomeo.jpg',
+            post: 'pobla with mga ropa @Ivan Ruiz @Lance Tyson Ortiz @Heidian Del Mundo',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Art Vincent Alfanta',
+            profileImage: 'assets/images/art.jpg',
+            post: 'Happy anniversary, mahal ko! @Alliana Reese Javier',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Clane Nathan Alfanta',
+            profileImage: 'assets/images/clane.jpg',
+            post: '@Vivian Paige Riguella, abs ko o pwet ko?',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Crane Ethan Alfanta',
+            profileImage: 'assets/images/crane.jpg',
+            post: 'Cyle Rigel',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Prince Larry Alfanta',
+            profileImage: 'assets/images/larry.jpg',
+            post: 'Sponty Siargao with my adi',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Randell Shan Alfanta',
+            profileImage: 'assets/images/randell.jpg',
+            post: 'City of Love with my love',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
+            name: 'Hans Gabriel Alfanta',
+            profileImage: 'assets/images/gab.jpg',
+            post: 'Shea and Darvin\'s first day at school',
+            description: 'Posted a photo.',
+          ),
+          notif.Notification(
             name: 'Winter Aconite Alfanta',
             profileImage: 'assets/images/aconite.jpg',
-            post: 'Friend',
-            description: 'Accepted your friend request.',
+            post: 'Alexa play Merry Christmas Please Don\'t Call',
+            description: 'Posted a photo.',
           ),
+          notif.Notification(
+            name: 'Ashery Nicole Eleazar',
+            profileImage: 'assets/images/ashy.jpg',
+            post: 'Ikakalat ko talagang mahilig ka sa kalbo @Winter Aconite Alfanta',
+            description: 'Posted a photo.',
+          ),
+
           Divider(),
         ],
       ),

@@ -28,13 +28,12 @@ class _HomeScreenState extends State<HomeScreen> {
           text: isNotificationScreen ? 'Notifications' : 'Wanderdust',
           fontSize: ScreenUtil().setSp(25),
           color: isNotificationScreen ? Colors.black : WD_PRIMARY,
-          fontFamily: isNotificationScreen ? 'Frutiger' : 'Klavika',
+          fontFamily: 'Klavika',
         ),
       ),
-      body: IndexedStack(
-        index: _selectedIndex,
-        children: const <Widget>[NewsFeedScreen(), NotificationScreen()],
-      ),
+      body: _selectedIndex == 1
+          ? const NotificationScreen()
+          : const NewsFeedScreen(),
       bottomNavigationBar: BottomNavigationBar(
         showSelectedLabels: false,
         showUnselectedLabels: false,
