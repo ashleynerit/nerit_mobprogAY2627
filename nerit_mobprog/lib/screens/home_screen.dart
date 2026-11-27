@@ -44,6 +44,7 @@ class _HomeScreenState extends State<HomeScreen> {
             icon: Icon(Icons.notifications),
             label: 'Notifications',
           ),
+          BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profile'),
         ],
         selectedItemColor: WD_PRIMARY,
         currentIndex: _selectedIndex,
@@ -52,6 +53,8 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _onTappedBar(int value) {
+    if (value == 2) return;
+
     setState(() {
       _selectedIndex = value;
     });
