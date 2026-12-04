@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import '../widgets/custom_button.dart';
@@ -34,9 +34,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     decoration: BoxDecoration(
                       color: Colors.grey[300],
                       image: const DecorationImage(
-                        image: NetworkImage(
-                          'https://picsum.photos/id/1060/800/400',
-                        ),
+                        image: AssetImage('assets/images/ashley.jpg'),
                         fit: BoxFit.cover,
                       ),
                     ),
@@ -49,8 +47,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       children: [
                         const CircleAvatar(
                           radius: 50,
-                          backgroundImage: NetworkImage(
-                            'https://flutter.github.io/assets-for-api-docs/assets/widgets/owl-2.jpg',
+                          backgroundImage: AssetImage(
+                            'assets/images/ashley.jpg',
                           ),
                         ),
                         Positioned(
@@ -80,7 +78,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     CustomText(
-                      text: 'Cyrus Rj Robles',
+                      text: 'Ashley Nicole Nerit',
                       fontWeight: FontWeight.bold,
                       fontSize: ScreenUtil().setSp(20),
                       color: Colors.black,
@@ -89,7 +87,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     Row(
                       children: [
                         CustomText(
-                          text: '10K',
+                          text: '879',
                           fontSize: ScreenUtil().setSp(15),
                           color: Colors.black,
                           fontWeight: FontWeight.bold,
@@ -109,7 +107,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         ),
                         SizedBox(width: ScreenUtil().setWidth(5)),
                         CustomText(
-                          text: '1',
+                          text: '800',
                           fontSize: ScreenUtil().setSp(15),
                           color: Colors.black,
                           fontWeight: FontWeight.bold,
@@ -140,7 +138,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
               ),
               SizedBox(height: ScreenUtil().setHeight(10)),
               TabBar(
-                indicatorColor: FB_DARK_PRIMARY,
+                indicatorColor: WD_DARK_PRIMARY,
                 tabs: [
                   Tab(
                     child: CustomText(
@@ -180,27 +178,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
     return Column(
       children: [
         PostCard(
-          userName: 'Cyrus Rj Robles',
+          userName: 'Ashley Nicole Nerit',
           postContent: 'Kamusta',
           numOfLikes: 100,
           date: 'October 11',
-          profileImageUrl: 'https://flutter.github.io/assets-for-api-docs/assets/widgets/owl-2.jpg',
-        ),
-        PostCard(
-          userName: 'Cyrus Rj Robles',
-          postContent: 'Exploring Flutter network images and custom widgets!',
-          numOfLikes: 100,
-          date: 'October 11',
-          imageUrl: 'https://picsum.photos/id/237/600/400',
-          profileImageUrl: 'https://flutter.github.io/assets-for-api-docs/assets/widgets/owl-2.jpg',
-        ),
-        PostCard(
-          userName: 'Cyrus Rj Robles',
-          postContent: 'Testing local asset image in PostCard.',
-          numOfLikes: 100,
-          date: 'October 11',
-          imageUrl: 'assets/images/owl.jpg',
-          profileImageUrl: 'assets/images/owl.jpg',
+          profileImageUrl: 'assets/images/ashley.jpg',
         ),
       ],
     );
@@ -211,8 +193,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
       children: [
         CustomInformation(
           name: 'Works',
-          post: 'Krusty Crab',
-          description: 'Description',
+          post: 'Taste of Hans',
+          description: 'Cafe Manager',
           imageUrl: 'https://picsum.photos/id/1062/200/200',
           postPrefix: '',
         ),
@@ -220,13 +202,13 @@ class _ProfileScreenState extends State<ProfileScreen> {
           name: 'Graduated',
           post: 'National University',
           description: 'BSIT MWA',
-          imageUrl: 'assets/images/NUCCITLogo_Black.png',
+          imageUrl: 'assets/images/nulogo.png',
           postPrefix: '',
         ),
         CustomInformation(
-          name: 'In a relationship',
-          post: 'Manila',
-          description: 'since 2001',
+          name: 'Widowed',
+          post: 'Nueva Ecija',
+          description: 'since 2026',
           icon: Icon(Icons.favorite, size: ScreenUtil().setSp(35)),
           postPrefix: '',
         ),

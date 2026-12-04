@@ -4,6 +4,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../constants.dart';
 import '../screens/newsfeed_screen.dart';
 import '../screens/notification_screen.dart';
+import '../screens/profile_screen.dart';
 import '../widgets/custom_text.dart';
 
 class HomeScreen extends StatefulWidget {
@@ -19,20 +20,27 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     final isNotificationScreen = _selectedIndex == 1;
+    final isProfileScreen = _selectedIndex == 2;
 
     return Scaffold(
       appBar: AppBar(
         shadowColor: WD_TEXT_COLOR_WHITE,
         elevation: 2,
         title: CustomText(
-          text: isNotificationScreen ? 'Notifications' : 'Wanderdust',
+          text: isNotificationScreen
+              ? 'Notifications'
+              : isProfileScreen
+              ? 'Profile'
+              : 'Wanderdust',
           fontSize: ScreenUtil().setSp(25),
-          color: isNotificationScreen ? Colors.black : WD_PRIMARY,
+          color: _selectedIndex == 0 ? WD_PRIMARY : Colors.black,
           fontFamily: 'Klavika',
         ),
       ),
       body: _selectedIndex == 1
           ? const NotificationScreen()
+          : _selectedIndex == 2
+          ? const ProfileScreen()
           : const NewsFeedScreen(),
       bottomNavigationBar: BottomNavigationBar(
         showSelectedLabels: false,
@@ -53,8 +61,6 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void _onTappedBar(int value) {
-    if (value == 2) return;
-
     setState(() {
       _selectedIndex = value;
     });
