@@ -34,7 +34,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     decoration: BoxDecoration(
                       color: Colors.grey[300],
                       image: const DecorationImage(
-                        image: AssetImage('assets/images/ashley.jpg'),
+                        image: AssetImage('assets/images/coverphoto.jpg'),
                         fit: BoxFit.cover,
                       ),
                     ),
@@ -195,7 +195,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           name: 'Works',
           post: 'Taste of Hans',
           description: 'Cafe Manager',
-          imageUrl: 'https://picsum.photos/id/1062/200/200',
+          imageUrl: 'assets/images/worklogo.png',
           postPrefix: '',
         ),
         CustomInformation(
