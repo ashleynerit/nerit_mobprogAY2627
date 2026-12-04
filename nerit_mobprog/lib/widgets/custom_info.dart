@@ -3,19 +3,36 @@ import 'package:nerit_mobprog/widgets/custom_text.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
-class Notification extends StatelessWidget {
-  const Notification({
+class CustomInformation extends StatelessWidget {
+  const CustomInformation({
     super.key,
     required this.name,
     required this.post,
     required this.description,
-    required this.profileImage,
+    this.profileImage,
+    this.imageUrl,
+    this.icon,
+    this.postPrefix = 'Posted: ',
   });
 
   final String name;
   final String post;
   final String description;
-  final String profileImage;
+  final String? profileImage;
+  final String? imageUrl;
+  final Icon? icon;
+  final String postPrefix;
+
+  ImageProvider<Object>? _imageProvider() {
+    final path = imageUrl ?? profileImage;
+    if (path == null) return null;
+
+    final uri = Uri.tryParse(path);
+    if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
+      return NetworkImage(path);
+    }
+    return AssetImage(path);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -25,7 +42,8 @@ class Notification extends StatelessWidget {
         children: [
           CircleAvatar(
             radius: ScreenUtil().setSp(25),
-            backgroundImage: AssetImage(profileImage),
+            backgroundImage: _imageProvider(),
+            child: icon,
           ),
           SizedBox(width: ScreenUtil().setWidth(10)),
           Expanded(
@@ -39,7 +57,7 @@ class Notification extends StatelessWidget {
                   fontWeight: FontWeight.w800,
                 ),
                 CustomText(
-                  text: 'Posted: $post',
+                  text: '$postPrefix$post',
                   fontSize: ScreenUtil().setSp(13),
                   color: Colors.black,
                 ),

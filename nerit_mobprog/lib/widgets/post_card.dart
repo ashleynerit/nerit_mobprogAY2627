@@ -4,23 +4,31 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import '../constants.dart';
 import 'custom_text.dart';
 
-class NewsFeedCard extends StatelessWidget {
+class PostCard extends StatelessWidget {
   final String userName;
   final String postContent;
   final String date;
   final int numOfLikes;
-  final String? postImage;
-  final String profileImage;
+  final String? imageUrl;
+  final String profileImageUrl;
 
-  const NewsFeedCard({
+  const PostCard({
     super.key,
     required this.userName,
     required this.postContent,
     this.numOfLikes = 0,
-    this.postImage,
+    this.imageUrl,
     required this.date,
-    required this.profileImage,
+    required this.profileImageUrl,
   });
+
+  ImageProvider<Object> _imageProvider(String path) {
+    final uri = Uri.tryParse(path);
+    if (uri != null && (uri.scheme == 'http' || uri.scheme == 'https')) {
+      return NetworkImage(path);
+    }
+    return AssetImage(path);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -36,7 +44,7 @@ class NewsFeedCard extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: 20,
-                  backgroundImage: AssetImage(profileImage),
+                  backgroundImage: _imageProvider(profileImageUrl),
                 ),
                 const SizedBox(width: 10),
                 Column(
@@ -78,9 +86,9 @@ class NewsFeedCard extends StatelessWidget {
               color: Colors.black,
             ),
             SizedBox(height: ScreenUtil().setHeight(5)),
-            if (postImage != null)
-              Image.asset(
-                postImage!,
+            if (imageUrl != null)
+              Image(
+                image: _imageProvider(imageUrl!),
                 width: double.infinity,
                 height: ScreenUtil().setHeight(300),
                 fit: BoxFit.cover,
