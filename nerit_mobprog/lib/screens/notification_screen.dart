@@ -19,10 +19,9 @@ class _NotificationScreenState extends State<NotificationScreen> {
       child: ListView(
         children: const [
           notif.CustomInformation(
-            name: 'Prince Lomeo Alfanta and 9 others',
-            profileImage: 'assets/images/lomeo.jpg',
-            post: 'Hi, guys like4like mga ropa ko jan',
-            description: 'Liked your post.',
+            name: 'Unknown',
+            post: 'Hi',
+            description: 'Posted a photo.',
           ),
           notif.CustomInformation(
             name: 'Prince Lomeo Alfanta',
@@ -57,7 +56,7 @@ class _NotificationScreenState extends State<NotificationScreen> {
           notif.CustomInformation(
             name: 'Randell Shan Alfanta',
             profileImage: 'assets/images/randell.jpg',
-            post: 'misyu bbqng maarte',
+            post: '6th',
             description: 'Posted a photo.',
           ),
           notif.CustomInformation(

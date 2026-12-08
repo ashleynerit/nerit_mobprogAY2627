@@ -40,3 +40,16 @@ Some of the errors I encountered and resolved:
 
 Reflection:
 Today’s Flutter activity went smoothly with very few problems. I rebranded the app title from Facebook to Wanderdust and updated the color scheme to shades of purple and pink. To let each post have its own picture instead of showing one default image, I changed postImage from a Boolean to a String so I can pass different image paths directly in newsfeed_screen. On the notification screen, I added logic to switch the AppBar title to "Notifications" in black whenever notificationScreen is active, added user photos to each item, and wrapped everything in a ListView to make it scrollable. I also added another Bar Navigation Item which is the Profile icon. Overall, it was a quick and easy session.
+
+
+### Laboratory 3:
+
+Some of the errors I've encountered and fixed:
+- When I was adding new posts in my profile, I encountered the RenderFlex overflow where the Column contains widgets whose combined height exceeds the available space. What i did is I made the content scrollable using SingleChildScrollView where the column is inside it and the widgets are inside the column.
+
+- But when I tried to navigate it like scrolling, I had a hard time to scroll back because the posts are using SingleChildScrollView and the profile card is static, so it does not scroll along. To fix it, I changed it into ListView to see if it will work.
+
+- BUTTT IT STILL DON'T SO I ASKED FOR HELP TO CHATGPT AND IT HELPED ME FIXED IT! I encountered a layout issue where the profile tabs disappeared while scrolling and the content caused a RenderFlex overflow. I fixed it I also used SliverPersistentHeaderDelegate to keep the tabs visible at the top while scrolling, allowing the profile header to move away without hiding the navigation tabs and SliverPersistentHeaderDelegate to keep the tabs visible at the top while scrolling, allowing the profile header to move away without hiding the navigation tabs. 
+
+Reflection:
+For today, I learned how to reuse existing Post widgets to display posts on both the main feed and the profile page, making my code more organized and efficient. I also fixed the scrolling issue in my profile by using NestedScrollView and SliverPersistentHeaderDelegate to keep the tabs visible while scrolling. This helped me better understand widget reusability and Flutter's layout and scrolling behavior.I didn't had much technical problems since I already know how to handle them on my previous activities. I only encountered more on the syntax itself.

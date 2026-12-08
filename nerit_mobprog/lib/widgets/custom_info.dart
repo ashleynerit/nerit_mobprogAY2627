@@ -36,14 +36,19 @@ class CustomInformation extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final imageProvider = _imageProvider();
+
     return Container(
       padding: EdgeInsets.all(ScreenUtil().setSp(15)),
       child: Row(
         children: [
           CircleAvatar(
             radius: ScreenUtil().setSp(25),
-            backgroundImage: _imageProvider(),
-            child: icon,
+            backgroundColor: imageProvider == null ? Colors.grey[300] : null,
+            backgroundImage: imageProvider,
+            child:
+                icon ??
+                (imageProvider == null ? const Icon(Icons.person) : null),
           ),
           SizedBox(width: ScreenUtil().setWidth(10)),
           Expanded(
