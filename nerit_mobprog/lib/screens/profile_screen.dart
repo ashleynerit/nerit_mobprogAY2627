@@ -250,15 +250,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
           name: 'Works',
           post: 'Taste of Hans',
           description: 'Cafe Manager',
-          imageUrl: 'assets/images/worklogo.png',
+          profileImage: 'assets/images/worklogo.png',
           postPrefix: '',
+          atProfile: true,
         ),
         CustomInformation(
           name: 'Graduated',
           post: 'National University',
           description: 'BSIT MWA',
-          imageUrl: 'assets/images/nulogo.png',
+          profileImage: 'assets/images/nulogo.png',
           postPrefix: '',
+          atProfile: true,
         ),
         CustomInformation(
           name: 'Widowed',
@@ -266,6 +268,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
           description: 'since 2026',
           icon: Icon(Icons.favorite, size: ScreenUtil().setSp(35)),
           postPrefix: '',
+          atProfile: true,
         ),
       ],
     );
