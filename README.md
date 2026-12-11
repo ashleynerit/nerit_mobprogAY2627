@@ -53,3 +53,8 @@ Some of the errors I've encountered and fixed:
 
 Reflection:
 For today, I learned how to reuse existing Post widgets to display posts on both the main feed and the profile page, making my code more organized and efficient. I also fixed the scrolling issue in my profile by using NestedScrollView and SliverPersistentHeaderDelegate to keep the tabs visible while scrolling. This helped me better understand widget reusability and Flutter's layout and scrolling behavior.I didn't had much technical problems since I already know how to handle them on my previous activities. I only encountered more on the syntax itself.
+
+### Laboratory 4:
+
+For this laboratory activity, I didn't had any errors. I finished it on time and was able to do all the enhancement.
+
